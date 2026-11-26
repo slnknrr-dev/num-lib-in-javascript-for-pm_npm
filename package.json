@@ -1,0 +1,72 @@
+{
+  "name": "@slnknrr/num-ez",
+  "version": "1.2.0",
+  "description": "The friendly face of @slnknrr/num-im: the same exact, any-base number engine behind familiar names, plain booleans and ready arrays. Exact arithmetic past 2^53, base conversion, canonical validation, modular arithmetic, number theory, bit metrics, digit surgery, formatting, aggregates and sequences — as strings, in bases 2–36 or a custom alphabet.",
+  "keywords": [
+    "bignum",
+    "arbitrary-precision",
+    "base-conversion",
+    "radix",
+    "bigint",
+    "rational",
+    "exact-arithmetic",
+    "numeric-string",
+    "validator",
+    "modular-arithmetic",
+    "gcd",
+    "primality",
+    "number-theory",
+    "factorial",
+    "fibonacci",
+    "statistics",
+    "num-im"
+  ],
+  "license": "MIT",
+  "author": "Yury Slinkin <slnknrr.dev@gmail.com> (https://github.com/slnknrr-dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slnknrr-dev/num-lib-in-javascript-for-pm_npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slnknrr-dev/num-lib-in-javascript-for-pm_npm/issues"
+  },
+  "homepage": "https://github.com/slnknrr-dev/num-lib-in-javascript-for-pm_npm/tree/num-ez#readme",
+  "funding": {
+    "type": "ko-fi",
+    "url": "https://ko-fi.com/slnknrr"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/num-ez.d.ts",
+      "default": "./src/num-ez.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./src/num-ez.js",
+  "types": "./types/num-ez.d.ts",
+  "files": [
+    "src",
+    "types/num-ez.d.ts",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "types": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run types && npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@slnknrr/num-im": "^1.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
