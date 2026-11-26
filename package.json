@@ -1,0 +1,70 @@
+{
+  "name": "@slnknrr/num-im",
+  "version": "1.2.0",
+  "description": "Numbers as text, in any base, without lying. Exact string-first arithmetic past 2^53 — bases 2–36 or a custom alphabet, canonical forms, modular arithmetic, number theory, bit metrics, and regex validators.",
+  "keywords": [
+    "bignum",
+    "arbitrary-precision",
+    "base-conversion",
+    "radix",
+    "arbitrary-base",
+    "bigint",
+    "rational",
+    "exact-arithmetic",
+    "numeric",
+    "regex",
+    "validator",
+    "bit-manipulation",
+    "modular-arithmetic",
+    "modexp",
+    "gcd",
+    "primality",
+    "number-theory",
+    "checksum"
+  ],
+  "license": "MIT",
+  "author": "Yury Slinkin <slnknrr.dev@gmail.com> (https://github.com/slnknrr-dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slnknrr-dev/num-lib-in-javascript-for-pm_npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slnknrr-dev/num-lib-in-javascript-for-pm_npm/issues"
+  },
+  "homepage": "https://github.com/slnknrr-dev/num-lib-in-javascript-for-pm_npm/tree/num-im#readme",
+  "funding": {
+    "type": "ko-fi",
+    "url": "https://ko-fi.com/slnknrr"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types/num-im.d.ts",
+      "default": "./src/num-im.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./src/num-im.js",
+  "types": "./types/num-im.d.ts",
+  "files": [
+    "src/num-im.js",
+    "types/num-im.d.ts",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "types": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run types && npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
